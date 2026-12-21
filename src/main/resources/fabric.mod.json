@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "trimcombine",
+  "version": "1.5.1",
+  "name": "Trim Combine",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.trimcombine.TrimCombine"],
+    "client": ["com.trimcombine.TrimCombineClient"]
+  },
+  "mixins": ["trimcombine.mixins.json"],
+  "depends": { "minecraft": "1.21.1", "fabricloader": ">=0.16.0", "fabric-api": "*" }
+}

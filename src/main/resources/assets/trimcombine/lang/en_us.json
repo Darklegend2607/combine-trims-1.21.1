@@ -1,0 +1,22 @@
+{
+ "item.trimcombine.quartz_water_bucket": "Quartz Water Bucket",
+ "block.trimcombine.quartz_water": "Quartz Water",
+ "item.trimcombine.iron_water_bucket": "Iron Water Bucket",
+ "block.trimcombine.iron_water": "Iron Water",
+ "item.trimcombine.netherite_water_bucket": "Netherite Water Bucket",
+ "block.trimcombine.netherite_water": "Netherite Water",
+ "item.trimcombine.redstone_water_bucket": "Redstone Water Bucket",
+ "block.trimcombine.redstone_water": "Redstone Water",
+ "item.trimcombine.copper_water_bucket": "Copper Water Bucket",
+ "block.trimcombine.copper_water": "Copper Water",
+ "item.trimcombine.gold_water_bucket": "Gold Water Bucket",
+ "block.trimcombine.gold_water": "Gold Water",
+ "item.trimcombine.emerald_water_bucket": "Emerald Water Bucket",
+ "block.trimcombine.emerald_water": "Emerald Water",
+ "item.trimcombine.diamond_water_bucket": "Diamond Water Bucket",
+ "block.trimcombine.diamond_water": "Diamond Water",
+ "item.trimcombine.lapis_water_bucket": "Lapis Water Bucket",
+ "block.trimcombine.lapis_water": "Lapis Water",
+ "item.trimcombine.amethyst_water_bucket": "Amethyst Water Bucket",
+ "block.trimcombine.amethyst_water": "Amethyst Water"
+}

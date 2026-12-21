@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "com.trimcombine.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["SmithingTrimRecipeMixin", "ItemCombinerAccessor", "SmithingMenuMixin"],
+  "client": ["HumanoidArmorLayerMixin", "ItemRendererMixin", "TridentItemMixin", "SpriteContentsAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}

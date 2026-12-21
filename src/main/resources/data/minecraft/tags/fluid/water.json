@@ -1,0 +1,25 @@
+{
+ "replace": false,
+ "values": [
+  "trimcombine:quartz_water",
+  "trimcombine:flowing_quartz_water",
+  "trimcombine:iron_water",
+  "trimcombine:flowing_iron_water",
+  "trimcombine:netherite_water",
+  "trimcombine:flowing_netherite_water",
+  "trimcombine:redstone_water",
+  "trimcombine:flowing_redstone_water",
+  "trimcombine:copper_water",
+  "trimcombine:flowing_copper_water",
+  "trimcombine:gold_water",
+  "trimcombine:flowing_gold_water",
+  "trimcombine:emerald_water",
+  "trimcombine:flowing_emerald_water",
+  "trimcombine:diamond_water",
+  "trimcombine:flowing_diamond_water",
+  "trimcombine:lapis_water",
+  "trimcombine:flowing_lapis_water",
+  "trimcombine:amethyst_water",
+  "trimcombine:flowing_amethyst_water"
+ ]
+}
